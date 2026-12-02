@@ -1,6 +1,6 @@
 <Configuration ID="89559717-5e3f-482b-aeec-158aed050ac6">
   <Add OfficeClientEdition="32" Channel="Current">
-    <Product ID="O365ProPlusRetail">
+    <Product ID="O365BusinessRetail">
       <Language ID="nl-nl" />
       <Language ID="en-us" />
       <ExcludeApp ID="Groove" />
