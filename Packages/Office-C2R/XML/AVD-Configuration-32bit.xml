@@ -7,6 +7,13 @@
       <ExcludeApp ID="Lync" />
       <ExcludeApp ID="Bing" />
     </Product>
+    <Product ID="VisioProRetail">
+      <Language ID="nl-nl" />
+      <Language ID="en-us" />
+      <ExcludeApp ID="Groove" />
+      <ExcludeApp ID="Lync" />
+      <ExcludeApp ID="Bing" />
+    </Product>
   </Add>
   <Property Name="SharedComputerLicensing" Value="1" />
   <Property Name="FORCEAPPSHUTDOWN" Value="FALSE" />
